@@ -1,0 +1,7 @@
+services:
+  sama-chat:
+    build: .
+    container_name: sama-chat
+    ports:
+      - "3000:3000"
+    restart: unless-stopped
